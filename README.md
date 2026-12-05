@@ -66,4 +66,4 @@ assignment's checks assume these are unchanged. Do B0 by changing `k8s/` only.
 
 ## Recording
 
-Recording link: <!-- paste your link here -->
+Recording link: <YOUR-LINK>
